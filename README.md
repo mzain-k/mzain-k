@@ -1,6 +1,6 @@
 # Hey 👋 I'm Zain Khan
 
-### CS Student | Python & Flutter Developer | Cybersecurity | Agentic AI
+### CS Student | Python & Flutter Developer | Agentic AI | Cybersecurity
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mzain-k&label=Profile%20views&color=00FFFF&style=flat-square)
 
