@@ -8,7 +8,7 @@
 
 ## 📌 About Me
 
-- 🎓 CS undergraduate at NUST Balochistan (4th Semester)
+- 🎓 CS undergraduate at NUST Balochistan (5th Semester)
 - 🔭 Currently working on **Multi Agent RAG System** — a Python-based Agentic AI System
 - 🌱 Learning **x86 Assembly** and deepening into **Cybersecurity**
 - 👯 Looking to collaborate on AI, cybersecurity tools, and full-stack mobile apps
